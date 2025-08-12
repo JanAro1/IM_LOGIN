@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "profile": "image.jpeg",
+    "name": "Jan-Aro",
+    "age": 21
+  },
+  {
+    "id": 2,
+    "profile": "image.jpeg",
+    "name": "JV",
+    "age": 21
+  }
+]
